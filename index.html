@@ -1,0 +1,163 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fintech Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <a href="#main" class="skip-link">Skip to content</a>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <h2 class="brand">FinTrack</h2>
+
+            <nav class="primary-nav">
+                <ul>
+                    <li><a href="#dashboard">Dashboard</a></li>
+                    <li><a href="#transactions">Transactions</a></li>
+                    <li><a href="#plans">Plans</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+
+        <section class="hero" id="dashboard">
+            <div class="hero-content">
+                <p class="hero-label">PERSONAL FINANCE MANAGEMENT</p>
+                <h1>Manage Your Money Smarter</h1>
+                <p>Track your balance, monitor transactions and plan your financial future in one place.</p>
+                <a href="#transactions" class="hero-button">View Transactions</a>
+            </div>
+
+            <img src="images/dashboard.jpg" alt="Laptop displaying a personal finance dashboard">
+        </section>
+
+        <section class="balance-section section">
+            <h2>Account Overview</h2>
+
+            <div class="balance-card">
+                <p>Total Account Balance</p>
+                <h3>₹85,450.00</h3>
+                <p>Available balance</p>
+            </div>
+
+            <div class="stats-grid">
+                <article class="stat-card">
+                    <h3>₹45,000</h3>
+                    <p>Total Income</p>
+                </article>
+
+                <article class="stat-card">
+                    <h3>₹18,500</h3>
+                    <p>Total Expenses</p>
+                </article>
+
+                <article class="stat-card">
+                    <h3>₹26,500</h3>
+                    <p>Total Savings</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="transaction-section section" id="transactions">
+            <h2>Recent Transactions</h2>
+
+            <div class="transaction-content">
+                <img src="images/payment.jpg" alt="Online payment using a bank card">
+
+                <div class="transaction-list">
+                    <article class="transaction-card">
+                        <div>
+                            <h3>Salary</h3>
+                            <p>Monthly income</p>
+                        </div>
+                        <strong class="income">+ ₹35,000</strong>
+                    </article>
+
+                    <article class="transaction-card">
+                        <div>
+                            <h3>Shopping</h3>
+                            <p>Online purchase</p>
+                        </div>
+                        <strong class="expense">- ₹2,500</strong>
+                    </article>
+
+                    <article class="transaction-card">
+                        <div>
+                            <h3>Electricity Bill</h3>
+                            <p>Utility payment</p>
+                        </div>
+                        <strong class="expense">- ₹1,200</strong>
+                    </article>
+
+                    <article class="transaction-card">
+                        <div>
+                            <h3>Freelance Work</h3>
+                            <p>Additional income</p>
+                        </div>
+                        <strong class="income">+ ₹10,000</strong>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="plans-section section" id="plans">
+            <h2>Financial Plans</h2>
+
+            <img class="planning-image" src="images/planning.jpg"
+                 alt="Calculator and documents used for financial planning">
+
+            <div class="plans-grid">
+                <article class="plan-card">
+                    <h3>Emergency Fund</h3>
+                    <p>Save money for unexpected expenses.</p>
+                    <h4>₹15,000 / ₹30,000</h4>
+                </article>
+
+                <article class="plan-card">
+                    <h3>Travel Savings</h3>
+                    <p>Save money for your next trip.</p>
+                    <h4>₹8,000 / ₹20,000</h4>
+                </article>
+
+                <article class="plan-card">
+                    <h3>New Laptop</h3>
+                    <p>Build savings for a new laptop.</p>
+                    <h4>₹25,000 / ₹60,000</h4>
+                </article>
+            </div>
+        </section>
+
+        <section class="contact-section section" id="contact">
+            <h2>Contact Us</h2>
+            <p>Have a question? Send us a message.</p>
+
+            <form class="contact-form" action="#contact">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="4" required></textarea>
+
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 FinTrack. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
